@@ -113,9 +113,9 @@ docker-compose up --build
 
 | Роль | Email | Пароль | Права |
 |------|-------|--------|-------|
-| Администратор | admin@hospital.ru | admin123 | Полный доступ |
-| Врач | ivanov@hospital.ru | doctor123 | Просмотр/редактирование записей |
-| Регистратор | petrova@hospital.ru | reg123 | Регистрация пациентов |
+| Администратор | admin@hospital.com | admin123 | Полный доступ |
+| Врач | john.smith@hospital.com | doctor123 | Просмотр/редактирование записей |
+| Регистратор | anna.peterson@hospital.com | reg123 | Регистрация пациентов |
 
 ## 📖 API Документация
 
